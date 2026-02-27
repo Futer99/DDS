@@ -1,0 +1,46 @@
+
+
+header {
+  background-color: #5c4f77;
+   text-align: center;
+  margin-top: -40px;
+  font-size: 30px
+}
+body {
+  background-image: url(pflybq\ ajy.jpg);
+background-attachment: fixed;
+background-size: cover;
+  margin: 0px;
+background-repeat: no-repeat;
+}
+footer{
+    background-color: #240935;
+    text-align: center;
+    color: #BAACC7
+}
+
+a p {
+  background-color: rgb(127, 83, 138);
+  margin-left: 800px;
+  margin-right: 800px;
+  padding: 10px;
+  color:#B5B8B1;
+}
+a {
+  text-decoration: none;
+}
+h2 {
+  background-color: #766597;
+   text-align: center;
+   color: #c1b1ca;
+  font-size: 40px;
+  }
+  P {
+   font-size: 25PX;
+   color: #b9abc4;
+   margin-left: 10px;
+  }
+  h3 {
+     text-align: center;
+  }
+  
